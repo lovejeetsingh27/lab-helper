@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Lab - MongoDB Helper</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; text-align: center; padding: 40px; }
+        .container { max-width: 650px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin: auto; }
+        h1 { color: #333; font-size: 24px; }
+        p { color: #666; font-size: 16px; line-height: 1.5; }
+        .btn { display: inline-block; background-color: #ff0000; color: white; padding: 12px 24px; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 25px; margin-top: 20px; transition: 0.3s; }
+        .btn:hover { background-color: #cc0000; scale: 1.05; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛑 MongoDB Aggregation Errors & Lab Solution</h1>
+        <p>आज के लैब प्रैक्टिकल का पूरा कोड, चीट शीट और एरर फिक्सिंग गाइड नीचे दिए गए वीडियो लिंक पर लाइव उपलब्ध है। अपनी लैब फ़ाइल पूरी करने के लिए अभी देखें।</p>
+        
+        <!-- यहाँ अपनी YouTube वीडियो का लिंक डालें -->
+        <a href="https://youtube.com" target="_blank" class="btn">▶️ Watch Video & Get Code</a>
+    </div>
+</body>
+</html>
